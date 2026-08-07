@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>for aliah</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="petal-field" id="petalField" aria-hidden="true"></div>
+<canvas id="fireworksCanvas" aria-hidden="true"></canvas>
+
+<section class="screen" id="screen-1">
+  <div class="card gate-card">
+    <span class="eyebrow">Hello (,; ⩌ ;,)</span>
+    <h1 class="script-heading">Are you Aliah?</h1>
+    <p class="fine-print"></p>
+    <div class="btn-row">
+      <button class="btn btn-yes" id="btnYes">yes, it's me</button>
+      <button class="btn btn-no" id="btnNo">no</button>
+    </div>
+  </div>
+</section>
+
+<section class="screen intruder-screen" id="screen-intruder">
+  <div class="intruder-stage">
+    <div class="bear bear-angry" id="angryBear">
+      <div class="bear-ear bear-ear-l"></div>
+      <div class="bear-ear bear-ear-r"></div>
+      <div class="bear-head">
+        <div class="bear-eyebrow brow-l"></div>
+        <div class="bear-eyebrow brow-r"></div>
+        <div class="bear-eye eye-l"></div>
+        <div class="bear-eye eye-r"></div>
+        <div class="bear-snout">
+          <div class="bear-nose"></div>
+          <div class="bear-mouth mouth-angry"></div>
+        </div>
+      </div>
+      <div class="bear-body">
+        <div class="bear-arm arm-l"></div>
+        <div class="bear-arm arm-r"></div>
+      </div>
+    </div>
+    <div class="sign-post"></div>
+    <div class="warning-sign">GET OUTTA HERE!</div>
+  </div>
+  <button class="btn btn-tiny-retry" id="btnRetry">okay okay, let me try again</button>
+</section>
+
+<section class="screen" id="screen-2">
+  <div class="confirm-wrap">
+
+    <div class="bear bear-guard" id="guardBear">
+      <div class="bear-ear bear-ear-l"></div>
+      <div class="bear-ear bear-ear-r"></div>
+      <div class="bear-head">
+        <div class="bear-eyebrow brow-l" id="guardBrowL"></div>
+        <div class="bear-eyebrow brow-r" id="guardBrowR"></div>
+        <div class="bear-eye eye-l"></div>
+        <div class="bear-eye eye-r"></div>
+        <div class="bear-blush blush-l"></div>
+        <div class="bear-blush blush-r"></div>
+        <div class="bear-snout">
+          <div class="bear-nose"></div>
+          <div class="bear-mouth" id="guardMouth"></div>
+        </div>
+      </div>
+      <div class="bear-body">
+        <div class="bear-arm arm-l" id="guardArmL"></div>
+        <div class="bear-arm arm-r" id="guardArmR"></div>
+      </div>
+    </div>
+
+    <div class="card code-card">
+      <span class="eyebrow">one more thing</span>
+      <h2 class="script-heading small">what's d code?</h2>
+      <p class="fine-print">clue? lakas mo naman haha</p>
+
+      <div class="pin-row" id="pinRow">
+        <input type="tel" inputmode="numeric" maxlength="1" class="pin-box" data-index="0" autocomplete="off">
+        <input type="tel" inputmode="numeric" maxlength="1" class="pin-box" data-index="1" autocomplete="off">
+        <input type="tel" inputmode="numeric" maxlength="1" class="pin-box" data-index="2" autocomplete="off">
+        <input type="tel" inputmode="numeric" maxlength="1" class="pin-box" data-index="3" autocomplete="off">
+      </div>
+
+      <p class="error-msg" id="errorMsg">that's not it &mdash; try again</p>
+
+      <button class="btn btn-yes" id="btnSubmitCode">unlock</button>
+    </div>
+  </div>
+</section>
+
+<section class="screen" id="screen-3">
+  <div class="letter-stage">
+
+    <svg class="sunflower sunflower-a" viewBox="0 0 120 160" aria-hidden="true">
+      <use href="#sunflower-shape"></use>
+    </svg>
+    <svg class="sunflower sunflower-b" viewBox="0 0 120 160" aria-hidden="true">
+      <use href="#sunflower-shape"></use>
+    </svg>
+    <svg class="sunflower sunflower-c" viewBox="0 0 120 160" aria-hidden="true">
+      <use href="#sunflower-shape"></use>
+    </svg>
+    <svg class="sunflower sunflower-d" viewBox="0 0 120 160" aria-hidden="true">
+      <use href="#sunflower-shape"></use>
+    </svg>
+
+    <div class="card letter-card">
+      <span class="eyebrow">for aliah</span>
+      <h2 class="script-heading small">a letter, finally</h2>
+      <div class="letter-body" id="letterBody">
+        <p class="letter-p" id="p1"></p>
+        <p class="letter-p" id="p2"></p>
+        <p class="letter-p" id="p3"></p>
+      </div>
+      <div class="letter-sign">
+        <span class="script-heading tiny">always, anton</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<svg width="0" height="0" style="position:absolute">
+  <defs>
+    <g id="sunflower-shape">
+      <line x1="60" y1="90" x2="60" y2="155" stroke="#6f9450" stroke-width="4" stroke-linecap="round"/>
+      <path d="M60 120 Q40 130 34 145" stroke="#6f9450" stroke-width="3" fill="none" stroke-linecap="round"/>
+      <path d="M60 105 Q80 112 88 128" stroke="#6f9450" stroke-width="3" fill="none" stroke-linecap="round"/>
+      <g class="petal-group">
+        <ellipse cx="60" cy="35" rx="10" ry="20" fill="#FFC93C"/>
+        <ellipse cx="60" cy="35" rx="10" ry="20" fill="#FFC93C" transform="rotate(30 60 60)"/>
+        <ellipse cx="60" cy="35" rx="10" ry="20" fill="#FFC93C" transform="rotate(60 60 60)"/>
+        <ellipse cx="60" cy="35" rx="10" ry="20" fill="#FFC93C" transform="rotate(90 60 60)"/>
+        <ellipse cx="60" cy="35" rx="10" ry="20" fill="#FFC93C" transform="rotate(120 60 60)"/>
+        <ellipse cx="60" cy="35" rx="10" ry="20" fill="#FFC93C" transform="rotate(150 60 60)"/>
+        <ellipse cx="60" cy="35" rx="10" ry="20" fill="#FFC93C" transform="rotate(180 60 60)"/>
+        <ellipse cx="60" cy="35" rx="10" ry="20" fill="#FFC93C" transform="rotate(210 60 60)"/>
+        <ellipse cx="60" cy="35" rx="10" ry="20" fill="#FFC93C" transform="rotate(240 60 60)"/>
+        <ellipse cx="60" cy="35" rx="10" ry="20" fill="#FFC93C" transform="rotate(270 60 60)"/>
+        <ellipse cx="60" cy="35" rx="10" ry="20" fill="#FFC93C" transform="rotate(300 60 60)"/>
+        <ellipse cx="60" cy="35" rx="10" ry="20" fill="#FFC93C" transform="rotate(330 60 60)"/>
+      </g>
+      <circle cx="60" cy="60" r="17" fill="#8B5A2B"/>
+      <circle cx="53" cy="55" r="1.6" fill="#6b421f"/>
+      <circle cx="60" cy="53" r="1.6" fill="#6b421f"/>
+      <circle cx="67" cy="55" r="1.6" fill="#6b421f"/>
+      <circle cx="57" cy="61" r="1.6" fill="#6b421f"/>
+      <circle cx="64" cy="61" r="1.6" fill="#6b421f"/>
+      <circle cx="60" cy="67" r="1.6" fill="#6b421f"/>
+    </g>
+  </defs>
+</svg>
+
+<script src="script.js"></script>
+</body>
+</html>
